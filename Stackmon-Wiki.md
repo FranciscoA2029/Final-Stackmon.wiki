@@ -2,7 +2,8 @@
 
 Sadly, this page doesn't contain much information by itself and mainly serves the purpose of a bibliography.
 
-ITCH PAGE!!!!!  --> https://shadowrath06.itch.io/stackmon 
+ITCH PAGE!!!!!  --> https://shadowrath06.itch.io/stackmon
+
 Password: Stackmon
 
 **Bibliography**
