@@ -3,6 +3,7 @@
 Sadly, this page doesn't contain much information by itself and mainly serves the purpose of a bibliography.
 
 ITCH PAGE!!!!!  --> https://shadowrath06.itch.io/stackmon 
+Password: Stackmon
 
 **Bibliography**
 - Sound used for Evolution: "Pokemon Style Cry.wav by BradleyGoode -- https://freesound.org/s/414821/ -- License: Attribution 4.0"
